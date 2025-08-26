@@ -1,0 +1,13 @@
+name: Request Access
+description: Use this template to request access to the private repo.
+title: "Access request: <your-username>"
+labels: ["access-request"]
+body:
+  - type: input
+    id: github-username
+    attributes:
+      label: "Your GitHub Username"
+      description: "Enter your GitHub username so we can invite you."
+      placeholder: "e.g. octocat"
+    validations:
+      required: true
